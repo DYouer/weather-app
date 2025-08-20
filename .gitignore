@@ -1,0 +1,22 @@
+# Node
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build output
+dist/
+build/
+
+# Mac系统文件
+.DS_Store
+
+# 环境变量
+.env
+.env.*
+
+# IDE配置
+.vscode/
+.idea/ 
