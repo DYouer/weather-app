@@ -18,6 +18,7 @@ import TimeSelector from "./components/TimeSelector";
 import Navigation from "./components/Navigation";
 import { useSelectedHour } from "./hooks/useSelectedHour";
 
+
 // 天气应用主组件
 const WeatherApp = () => {
 	const [showModal, setShowModal] = useState(false);
@@ -59,8 +60,9 @@ const WeatherApp = () => {
 
 				<Button onClick={handleButtonClick}>
 					{/* 这种方式使用svg可以改变颜色,前提是svg中的stroke属性为currentColor */}
-					<svg className='w-6 h-6'>
-						<use href='../src/assets/icons/ico-time.svg' />
+					<svg className='w-6 h-6' viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'>
+						<circle cx='12' cy='12' r='9' stroke='currentColor' strokeWidth='2'/>
+						<path d='M12 8V12L14.75 14.75' stroke='currentColor' strokeWidth='2'/>
 					</svg>
 					<span className='text-xl font-medium'>设置时间点</span>
 				</Button>
